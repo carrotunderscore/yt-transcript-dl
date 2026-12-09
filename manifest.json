@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Transcript Downloader",
+  "version": "1.0.0",
+  "description": "Lägger till en ruta under YouTube-videor där du kan ladda ned videons transkript som en textfil.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
